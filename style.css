@@ -1,0 +1,138 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.quiz-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  padding: 30px 40px;
+  width: 90%;
+  max-width: 500px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.score-section {
+  background: #f1f7ff;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.question-section h2 {
+  color: #222;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.option {
+  background: #f8f9fa;
+  border: 1px solid #d1d9e6;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.option:hover {
+  background: #e9f2ff;
+}
+
+.correct {
+  background-color: limegreen;
+  color: #fff;
+}
+
+.wrong {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 10px 5px 0 5px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+.hide {
+  display: none;
+}
+
+/* MEDIA QUERIES */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .quiz-container {
+    padding: 25px 30px;
+    width: 95%;
+  }
+
+  .question-section h2 {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    padding: 8px 20px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .quiz-container {
+    padding: 20px 20px;
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .question-section h2 {
+    font-size: 1rem;
+  }
+
+  .option {
+    padding: 8px;
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+}

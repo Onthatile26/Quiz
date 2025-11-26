@@ -1,0 +1,63 @@
+
+
+[
+  {
+    "question": "What is the main role of a helpdesk?",
+    "options": [
+      
+    "Fix hardware issues",
+     "Support users with IT-related problems", 
+     "Sell computers", 
+     "Build websites"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which tool is used for remote desktop support?",
+    "options": [
+      "Zoom",
+     "TeamViewer",
+      "Spotify",  
+     "Photoshop"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the first step in troubleshooting?",
+    "options": ["Restart the computer", 
+    "Identify the problem", 
+    "Replace all parts", 
+    "Ignore the issue"
+  ],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does SLA stand for?",
+    "options": [
+      "Service Level Agreement",
+     "System Login Access", 
+     "Software Licensing Agreement",
+      "Server Load Access"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which one is a ticketing system?",
+    "options": ["Jira",
+     "Excel", 
+     "Word", 
+     "Paint"],
+    "correctIndex": 0
+  },
+
+{
+    "question": "What steps do you take to troubleshoot a computer that won’t turn on?",
+    "options": ["Check power connections and make sure the outlet is working.",
+     "Verify the power cable and adapter are functional.", 
+     "Check if indicator lights or fan sounds occur (to rule out PSU or motherboard issues)", 
+     "Test with a different power cable or outlet."],
+    "correctIndex": 0
+}
+
+
+]
+
+
